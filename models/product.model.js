@@ -10,7 +10,7 @@ const specificationSchema = new mongoose.Schema({}, { strict: false });
 
 const productSchema = new mongoose.Schema(
   {
-    id: { type: Number, required: true, unique: true },
+    id: { type: Number, required: false, unique: true },
     name: { type: String, required: true },
     price: { type: Number, required: true },
     category: String,
